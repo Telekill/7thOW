@@ -1,0 +1,24 @@
+﻿characters = {
+    SCP_Council = {
+        name=SCP_Council
+        portraits={
+            civilian={
+                large=GFX_portrait_SCP_character
+            }
+        }
+        country_leader={
+            ideology=neutrality
+            traits={ conservative_grandee }
+            expire="1938.12.12.1"
+        }
+    }
+    SCP_TFC = {
+        name=SCP_TFC
+        portraits={
+            military={
+                {!CHANGE!}
+            }
+        }
+        
+    }
+}

@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_portrait_SCP_character"
+        texturefile = "gfx/leaders/SCP/{!CHANGE!}"
+    }
+}
